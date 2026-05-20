@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador | Maison Noire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header is-scrolled">
+    <a class="brand" href="index.html#inicio">Maison Noire</a>
+    <nav>
+      <a href="index.html#eventos">Eventos</a>
+      <a href="catalogo.html?categoria=anillos">Catalogo</a>
+    </nav>
+  </header>
+
+  <main class="admin-shell">
+    <section class="admin-login" id="login-panel">
+      <p class="kicker">Acceso privado</p>
+      <h1>Administrador</h1>
+      <p>Gestion de eventos y articulos de la maison.</p>
+      <form id="login-form" class="admin-form">
+        <label>
+          Usuario
+          <input id="admin-user" type="text" autocomplete="username" required>
+        </label>
+        <label>
+          Contrasena
+          <input id="admin-pass" type="password" autocomplete="current-password" required>
+        </label>
+        <button type="submit">Entrar</button>
+        <p class="admin-message" id="login-message"></p>
+      </form>
+    </section>
+
+    <section class="admin-dashboard" id="admin-dashboard" hidden>
+      <div class="admin-heading">
+        <div>
+          <p class="kicker">Panel privado</p>
+          <h1>Gestion de contenido</h1>
+        </div>
+        <button class="ghost-button" id="logout-button" type="button">Cerrar sesion</button>
+      </div>
+
+      <div class="admin-tabs">
+        <button class="filter-tab is-active" type="button" data-admin-tab="eventos">Eventos</button>
+        <button class="filter-tab" type="button" data-admin-tab="articulos">Carga de articulos</button>
+        <button class="filter-tab" type="button" data-admin-tab="catalogo">Gestion de catalogo</button>
+      </div>
+
+      <section class="admin-panel is-active" id="panel-eventos">
+        <form id="event-form" class="admin-form">
+          <h2>Agregar evento</h2>
+          <label>Nombre del evento<input name="title" required></label>
+          <label>Estado
+            <select name="status" required>
+              <option value="activo">Activo</option>
+              <option value="proximo">Proximo</option>
+              <option value="realizado">Realizado</option>
+            </select>
+          </label>
+          <label>Fecha<input name="date" type="date" required></label>
+          <label>Ubicacion<input name="location" required></label>
+          <label>Descripcion<textarea name="description" rows="4" required></textarea></label>
+          <label>Imagen del evento<input name="image" type="file" accept="image/*"></label>
+          <button type="submit">Publicar evento</button>
+        </form>
+        <div class="admin-list" id="event-list"></div>
+      </section>
+
+      <section class="admin-panel" id="panel-articulos">
+        <form id="product-form" class="admin-form">
+          <h2>Carga de articulos</h2>
+          <label>Categoria
+            <select name="category" required>
+              <option value="anillos">Anillos</option>
+              <option value="aretes">Aretes</option>
+              <option value="collares">Collares</option>
+              <option value="pulseras">Pulseras</option>
+            </select>
+          </label>
+          <label>Codigo<input name="code" placeholder="MN-100" required></label>
+          <label>Nombre<input name="name" required></label>
+          <label>Precio opcional<input name="price" type="number" min="0" step="0.01" placeholder="Dejar vacio si no aplica"></label>
+          <label>Moneda
+            <select name="currency">
+              <option value="MXN">Pesos mexicanos</option>
+              <option value="USD">Dolares estadounidenses</option>
+              <option value="GBP">Libras</option>
+              <option value="EUR">Euros</option>
+            </select>
+          </label>
+          <label>Metal<input name="material" list="metal-options" required></label>
+          <label>Piedra<input name="gem" list="gem-options" required></label>
+          <label>Forma<input name="shape" list="shape-options" required></label>
+          <label>Disponible
+            <select name="availability">
+              <option value="true">Cita disponible</option>
+              <option value="false">Lista privada</option>
+            </select>
+          </label>
+          <label>Descripcion<textarea name="description" rows="4" required></textarea></label>
+          <label>Imagen del articulo<input name="image" type="file" accept="image/*"></label>
+          <button type="submit">Guardar articulo</button>
+        </form>
+        <datalist id="metal-options"></datalist>
+        <datalist id="gem-options"></datalist>
+        <datalist id="shape-options"></datalist>
+        <div class="admin-list" id="product-list"></div>
+      </section>
+
+      <section class="admin-panel" id="panel-catalogo">
+        <div class="admin-form admin-note">
+          <h2>Gestion de catalogo</h2>
+          <p>Oculta piezas base del catalogo o elimina articulos agregados desde administrador.</p>
+        </div>
+        <div class="admin-list" id="catalog-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

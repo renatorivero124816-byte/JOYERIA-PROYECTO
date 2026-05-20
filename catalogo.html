@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogo privado | Maison Noire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="catalogue-page">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header is-scrolled" aria-label="Navegacion principal">
+    <a class="brand" href="index.html#inicio" aria-label="Maison Noire inicio">Maison Noire</a>
+    <nav>
+      <a href="index.html#coleccion">Coleccion</a>
+      <a href="catalogo.html?categoria=anillos">Anillos</a>
+      <a href="catalogo.html?categoria=aretes">Aretes</a>
+      <a href="catalogo.html?categoria=collares">Collares</a>
+      <a href="catalogo.html?categoria=pulseras">Pulseras</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalogue-hero">
+      <div>
+        <p class="kicker">Catalogo privado</p>
+        <h1 id="catalogue-title">Anillos</h1>
+        <p id="catalogue-intro">Piezas disponibles solo bajo revision de maison.</p>
+      </div>
+      <a class="quiet-link" href="index.html#cita">Solicitar cita</a>
+    </section>
+
+    <section class="catalogue-shell">
+      <section class="catalogue-panel" aria-label="Filtros del catalogo">
+        <aside class="filters">
+          <p id="result-count">0 piezas</p>
+          <p class="filter-title">Categoria</p>
+          <div class="filter-tabs" id="category-tabs"></div>
+        </aside>
+        <div class="catalogue-meta">
+          <div class="refine-filters" aria-label="Refinar catalogo">
+            <label>
+              Material
+              <select id="material-filter">
+                <option value="todos">Todos</option>
+              </select>
+            </label>
+            <label>
+              Gema
+              <select id="gem-filter">
+                <option value="todos">Todas</option>
+              </select>
+            </label>
+            <label>
+              Forma
+              <select id="shape-filter">
+                <option value="todos">Todas</option>
+              </select>
+            </label>
+            <label class="check-filter">
+              <input id="available-filter" type="checkbox">
+              Disponibles
+            </label>
+            <button class="ghost-button" id="clear-filters" type="button">Limpiar</button>
+          </div>
+        </div>
+      </section>
+      <div class="catalogue-grid" id="catalogue-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="catalogo.js"></script>
+</body>
+</html>

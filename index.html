@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Noire | Alta joyeria privada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" aria-label="Navegacion principal">
+    <a class="brand" href="#inicio" aria-label="Maison Noire inicio">Maison Noire</a>
+    <nav>
+      <a href="#coleccion">Coleccion</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#cita">Cita privada</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-image" src="assets/hero-necklace.png" alt="Collar de alta joyeria en oro y diamantes suspendido sobre piedra negra">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="kicker">Alta joyeria privada</p>
+        <h1>Maison Noire</h1>
+        <p class="hero-copy">Piezas excepcionales, concebidas para un circulo reducido y reveladas solo por invitacion.</p>
+        <a class="quiet-link" href="#cita">Solicitar una audiencia</a>
+      </div>
+      <div class="scroll-note" aria-hidden="true">Descender</div>
+    </section>
+
+    <section class="statement reveal">
+      <p>El verdadero lujo no eleva la voz. Permanece a distancia, controla la luz y deja que el detalle haga inevitable el deseo.</p>
+    </section>
+
+    <section class="collection" id="coleccion" aria-label="Coleccion reservada">
+      <div class="collection-copy reveal">
+        <p class="kicker">Coleccion 01</p>
+        <h2>Obras discretas para presencia absoluta.</h2>
+        <p>Oro profundo, diamantes de seleccion estricta y gemas trazadas pieza por pieza. Cada creacion se produce en cantidades limitadas y se presenta en cita privada.</p>
+      </div>
+      <a class="feature-piece reveal" href="catalogo.html?categoria=anillos">
+        <img src="assets/macro-ring.png" alt="Macro fotografia de anillo de oro con diamantes">
+        <div>
+          <p class="piece-number">MN-102</p>
+          <h3>Anillo Paraiba Veil</h3>
+          <p>Turmalina paraiba azul electrico suspendida dentro de un halo abierto de diamantes.</p>
+          <span class="catalogue-link">Ver catalogo de anillos</span>
+        </div>
+      </a>
+      <a class="feature-piece wide reveal" href="catalogo.html?categoria=aretes">
+        <img src="assets/emerald-earrings.png" alt="Aretes de esmeralda y diamantes sobre pedestal de piedra oscura">
+        <div>
+          <p class="piece-number">MN-201</p>
+          <h3>Aretes Cascade Paraiba</h3>
+          <p>Tres turmalinas paraiba descienden entre diamantes redondos de luz fria.</p>
+          <span class="catalogue-link">Ver catalogo de aretes</span>
+        </div>
+      </a>
+      <a class="feature-piece wide reveal" href="catalogo.html?categoria=collares">
+        <img src="assets/hero-necklace.png" alt="Collar de oro y diamantes sobre piedra negra">
+        <div>
+          <p class="piece-number">MN-304</p>
+          <h3>Collar Emerald Cathedral</h3>
+          <p>Esmeraldas rectangulares colocadas como vitrales sobre oro articulado.</p>
+          <span class="catalogue-link">Ver catalogo de collares</span>
+        </div>
+      </a>
+      <a class="feature-piece reveal" href="catalogo.html?categoria=pulseras">
+        <img src="assets/macro-ring.png" alt="Pulsera de alta joyeria con oro y diamantes">
+        <div>
+          <p class="piece-number">MN-405</p>
+          <h3>Pulsera Onyx Ribbon</h3>
+          <p>Cinta de titanio negro con onix pulido y una linea minima de diamantes.</p>
+          <span class="catalogue-link">Ver catalogo de pulseras</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="events-section" id="eventos">
+      <div class="events-heading reveal">
+        <p class="kicker">Agenda privada</p>
+        <h2>Eventos de maison.</h2>
+        <p>Presentaciones realizadas, citas activas y proximas exhibiciones para invitados seleccionados.</p>
+      </div>
+      <div class="event-tabs" role="tablist" aria-label="Estados de eventos">
+        <button class="filter-tab is-active" type="button" data-event-filter="todos">Todos</button>
+        <button class="filter-tab" type="button" data-event-filter="activo">Activos</button>
+        <button class="filter-tab" type="button" data-event-filter="proximo">Proximos</button>
+        <button class="filter-tab" type="button" data-event-filter="realizado">Realizados</button>
+      </div>
+      <div class="events-grid" id="events-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="atelier" id="atelier">
+      <div class="atelier-line reveal">
+        <span>01</span>
+        <p>Seleccion de gemas por origen, profundidad y comportamiento ante la luz.</p>
+      </div>
+      <div class="atelier-line reveal">
+        <span>02</span>
+        <p>Modelado escultorico en oro, ajustado en silencio hasta alcanzar equilibrio.</p>
+      </div>
+      <div class="atelier-line reveal">
+        <span>03</span>
+        <p>Presentacion privada, sin catalogo publico, sin disponibilidad inmediata.</p>
+      </div>
+    </section>
+
+    <section class="private" id="cita">
+      <div class="private-inner reveal">
+        <p class="kicker">Acceso limitado</p>
+        <h2>La coleccion completa no se exhibe en linea.</h2>
+        <p>Una directora de maison revisa cada solicitud antes de coordinar una cita privada en salon o por videollamada cifrada.</p>
+        <form class="appointment" aria-label="Solicitud de cita privada">
+          <label>
+            Nombre
+            <input type="text" name="nombre" autocomplete="name">
+          </label>
+          <label>
+            Correo
+            <input type="email" name="correo" autocomplete="email">
+          </label>
+          <label>
+            Ciudad
+            <input type="text" name="ciudad" autocomplete="address-level2">
+          </label>
+          <button type="submit">Solicitar revision</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="admin-access" href="admin.html" aria-label="Acceso administrador">Admin</a>
+  <script src="script.js"></script>
+</body>
+</html>
